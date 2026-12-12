@@ -1,0 +1,6 @@
+{
+  "name": "نقوش هادفة للمقاولات العامة والاستثمار العقاري",
+  "description": "الموقع الرسمي لشركة نقوش هادفة للمقاولات العامة والاستثمار العقاري في الخمس، ليبيا — حلول إنشائية وتطوير عقاري بمعايير جودة عالمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
